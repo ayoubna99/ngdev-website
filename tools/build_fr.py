@@ -63,6 +63,7 @@ for en, fr in JS:
 
 # Page-level changes for the French version.
 html = html.replace('<html lang="en">', '<html lang="fr">', 1)
+html = html.replace('<link rel="canonical" href="https://ngdev.org/">', '<link rel="canonical" href="https://ngdev.org/fr/">', 1)
 html = html.replace('src="assets/', 'src="../assets/')
 html = html.replace('<a class="lang-switch" href="/fr/" hreflang="fr" lang="fr" aria-label="Version française">FR</a>',
                     '<a class="lang-switch" href="/" hreflang="en" lang="en" aria-label="English version">EN</a>')
