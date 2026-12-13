@@ -631,3 +631,95 @@ TEXT.update({
     'Tested on real devices and real edge cases, not just in demos.': 'Testé sur de vrais appareils et de vrais cas limites, pas seulement en démo.',
     'A stable launch, then monitoring and support after it.': 'Une mise en ligne stable, puis supervision et support.',
 })
+
+# ── personal portfolio version ──
+TEXT.update({
+    'Nadjem Ayoub — Software Engineer, Backend &amp; Security': 'Nadjem Ayoub — Ingénieur logiciel, backend &amp; sécurité',
+    'Nadjem Ayoub, software engineer focused on backend systems, autonomous AI agents and application security. Builder of Protectiny, NAQLI, Life and Recon-AI.':
+        "Nadjem Ayoub, ingénieur logiciel spécialisé dans les systèmes backend, les agents IA autonomes et la sécurité applicative. Créateur de Protectiny, NAQLI, Life et Recon-AI.",
+    'Nadjem Ayoub, back to top': 'Nadjem Ayoub, retour en haut',
+    'what-i-do': 'ce-que-je-fais', 'what-i-do/': 'ce-que-je-fais/', 'how-i-work': 'ma-méthode',
+    'software-engineer/': 'ingénieur-logiciel/',
+    'I&nbsp;build&nbsp;it. I&nbsp;ship&nbsp;it. I&nbsp;secure&nbsp;it.': 'Je&nbsp;le&nbsp;construis. Je&nbsp;le&nbsp;livre. Je&nbsp;le&nbsp;sécurise.',
+    "I'm Nadjem Ayoub, a software engineer focused on backend systems, autonomous AI agents and application security. I take products from idea to production, and make sure they hold up.":
+        "Je suis Nadjem Ayoub, ingénieur logiciel spécialisé dans les systèmes backend, les agents IA autonomes et la sécurité applicative. J'amène les produits de l'idée à la production, et je m'assure qu'ils tiennent.",
+    'See my work': 'Mes projets',
+    'Shipping since': 'En production depuis', 'Products shipped': 'Produits livrés', 'Engineers led': 'Ingénieurs dirigés',
+    'Automated tests written': 'Tests automatisés écrits',
+    'application-security': 'sécurité-applicative', 'rest-apis': 'api-rest', 'online-payments': 'paiement-en-ligne',
+    'One engineer, from idea to production': "Un seul ingénieur, de l'idée à la production",
+    'I design the backend, build the app, wire up payments, test its security and ship it, so you work with one person who knows the whole system.':
+        "Je conçois le backend, développe l'application, intègre les paiements, teste sa sécurité et la mets en ligne : vous travaillez avec une seule personne qui connaît tout le système.",
+    'Flutter · Kotlin · Laravel · SaaS': 'Flutter · Kotlin · Laravel · SaaS',
+    'From idea to the store: mobile apps and web platforms built secure from day one and checked against the OWASP Top 10 before every release.':
+        "De l'idée au store : applications mobiles et plateformes web sécurisées dès le premier jour et vérifiées selon l'OWASP Top 10 avant chaque mise en ligne.",
+    'Dashboards &amp; admin tools': "Tableaux de bord &amp; outils d'administration",
+    'Laravel · REST APIs · PostgreSQL · Supabase': 'Laravel · API REST · PostgreSQL · Supabase',
+    "Accounts, data, payments and integrations, built for real traffic. It's what runs NAQLI's ticketing for metro, tram and train.":
+        "Comptes, données, paiements et intégrations, prêts pour un vrai trafic. C'est ce qui fait tourner la billetterie NAQLI pour le métro, le tram et le train.",
+    'Secure REST APIs &amp; authentication': 'API REST &amp; authentification sécurisées',
+    'Databases (MySQL, PostgreSQL, Supabase)': 'Bases de données (MySQL, PostgreSQL, Supabase)',
+    'Integrations with other systems': 'Intégrations avec d’autres systèmes',
+    'Signed QR tickets &amp; role systems': 'Tickets QR signés &amp; gestion des rôles',
+    'LLM tool calling · Self-learning loops · Agents': "Appels d'outils LLM · Auto-apprentissage · Agents",
+    "Agents that plan, act and learn on their own, measured on real results: in real-phone tests, 47% of Life's nudges got the user off the app.":
+        "Des agents qui planifient, agissent et apprennent seuls, mesurés sur des résultats réels : lors de tests sur un vrai téléphone, 47 % des rappels de Life ont fait quitter l'app.",
+    'Thompson sampling &amp; Bayesian learning': 'Thompson sampling &amp; apprentissage bayésien',
+    'Voice, photo &amp; PDF understanding': 'Compréhension de la voix, des photos &amp; des PDF',
+    'Verified by code, never self-graded': "Vérifié par le code, jamais auto-évalué",
+    'Website security testing': 'Tests de sécurité de sites web',
+    'OWASP Top 10 · DAST · Recon-AI': 'OWASP Top 10 · DAST · Recon-AI',
+    'I test your website the way an attacker would, with Recon-AI, my own private scanner, and hand you a clear, prioritized list of fixes.':
+        "Je teste votre site comme le ferait un attaquant, avec Recon-AI, mon propre scanner privé, et vous remets une liste claire et priorisée de corrections.",
+    'XSS, SQL injection, access control &amp; more': "XSS, injection SQL, contrôle d'accès &amp; plus",
+    'Real exploits confirmed, false positives removed': 'Vraies failles confirmées, faux positifs éliminés',
+    'A clear fix list': 'Une liste claire de corrections',
+    'SATIM · PayPal · Slick Pay': 'SATIM · PayPal · Slick Pay',
+    'Card and international payments, already running in production with paying customers on Protectiny.':
+        'Paiements par carte et internationaux, déjà en production avec des clients payants sur Protectiny.',
+    'Subscriptions &amp; invoices': 'Abonnements &amp; factures',
+    'Deployment &amp; DevOps': 'Déploiement &amp; DevOps',
+    'Linux · Docker · GitHub Actions · cPanel': 'Linux · Docker · GitHub Actions · cPanel',
+    "Releases that don't break things: automated tests in CI, clean environment setup and zero-downtime updates.":
+        "Des mises en ligne qui ne cassent rien : tests automatisés en CI, environnements propres et mises à jour sans interruption.",
+    'CI pipelines (GitHub Actions)': 'Pipelines CI (GitHub Actions)', 'Docker &amp; Linux servers': 'Docker &amp; serveurs Linux',
+    'Database migrations': 'Migrations de bases de données', 'Zero-downtime updates': 'Mises à jour sans interruption',
+    'Show all 6 services': 'Voir les 6 services',
+    'Google Cybersecurity Professional Certificate': 'Certificat professionnel Google Cybersecurity',
+    'NASA Space Apps Challenge 2026': 'NASA Space Apps Challenge 2026',
+    'languages/': 'langues/', 'English (C1)': 'Anglais (C1)', 'French (fluent)': 'Français (courant)',
+    'Arabic (native)': 'Arabe (langue maternelle)', 'German (beginner)': 'Allemand (débutant)',
+    'Co-founder · sole engineer': 'Co-fondateur · seul ingénieur', 'Led a team of 5': "Chef d'une équipe de 5",
+    'Solo build': 'Réalisé seul', 'Led a team of 3': "Chef d'une équipe de 3", 'Led a team of 2': "Chef d'une équipe de 2",
+    'Recon-AI is effective enough that releasing it would hand the same capabilities to attackers. So it stays private, for security reasons: I run it myself, only on sites whose owners have authorized the test, and the findings go to them alone.':
+        "Recon-AI est assez efficace pour que sa publication donne les mêmes capacités aux attaquants. Il reste donc privé, pour des raisons de sécurité : je l'utilise moi-même, uniquement sur des sites dont les propriétaires ont autorisé le test, et les résultats ne sont communiqués qu'à eux.",
+    'Self-taught. Shipping in production since 2022.': 'Autodidacte. En production depuis 2022.',
+    'Software Engineer · Backend &amp; Security': 'Ingénieur logiciel · Backend &amp; sécurité',
+    "I started coding well before university and have shipped production software ever since. Since 2022 I've run NG Development, building web and mobile products for clients and for myself, and leading teams of 2 to 5 people.":
+        "J'ai commencé à coder bien avant l'université et je livre des logiciels en production depuis. Depuis 2022, je dirige NG Development : je développe des produits web et mobiles pour des clients et pour moi-même, et j'encadre des équipes de 2 à 5 personnes.",
+    "I'm also the co-founder and sole engineer of Protectiny, a live DNS-security SaaS with real SATIM and PayPal payments. Today my focus is autonomous AI agents and application &amp; network security.":
+        "Je suis aussi co-fondateur et seul ingénieur de Protectiny, un SaaS de sécurité DNS en production avec de vrais paiements SATIM et PayPal. Aujourd'hui, je me concentre sur les agents IA autonomes et la sécurité applicative &amp; réseau.",
+    'I learn your business and the problem before writing any code.': "Je comprends votre activité et le problème avant d'écrire la moindre ligne de code.",
+    "Let's build something together.": 'Construisons quelque chose ensemble.',
+    "Tell me what you're working on: a project, a role or a security test, and I'll get back to you.":
+        "Dites-moi sur quoi vous travaillez : un projet, un poste ou un test de sécurité, et je vous réponds.",
+    'Summary of Nadjem Ayoub': 'Présentation de Nadjem Ayoub',
+    'What is it about?': "De quoi s'agit-il ?", 'Select one': 'Choisissez',
+    'A project (app, website, backend)': 'Un projet (application, site web, backend)',
+    'An AI agent or automation': 'Un agent IA ou une automatisation', 'A website security test': "Un test de sécurité de site web",
+    'A full-time or contract role': 'Un poste (CDI ou mission)', 'Tell me about it': 'Parlez-moi de votre projet',
+    'Software engineer · Backend &amp; Security': 'Ingénieur logiciel · Backend &amp; sécurité',
+    'Nadjem Ayoub. All rights reserved.': 'Nadjem Ayoub. Tous droits réservés.',
+})
+KEEP.update({'ng.ship()', 'nadjem — zsh', 'LinkedIn ↗', 'GitHub ↗', 'nadjem@ngdev.org', 'linkedin.com/in/ayoub-n',
+             'github.com/ayoubna99', 'laravel', 'flutter', 'kotlin', 'python', 'devops'})
+JS[:] = [(a, b) for a, b in JS if 'software + it' not in a and 'text=Hello' not in a and 'we\'ll be in touch' not in a
+         and 'email us directly' not in a and 'business@ngdev.org' not in a]
+JS.extend([
+    ("['v', 'software engineer']", "['v', 'ingénieur logiciel']"),
+    ("['v', 'backend, ai agents, security']", "['v', 'backend, agents ia, sécurité']"),
+    ("\"Thanks, I'll get back to you shortly.\"", "\"Merci, je vous réponds très vite.\""),
+    ("'Something went wrong. Please try again or email me directly.'", "'Une erreur est survenue. Réessayez ou écrivez-moi directement.'"),
+    ("'Network error. Please try again or email nadjem@ngdev.org directly.'", "'Erreur réseau. Réessayez ou écrivez directement à nadjem@ngdev.org.'"),
+])
+JS.append(("['v', 'algeria']", "['v', 'algérie']"))

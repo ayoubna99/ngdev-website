@@ -1,35 +1,30 @@
-# NG Development
+# Nadjem Ayoub
 
-> NG Development is a software and IT company based in Algeria. We build apps and websites, set up and look after the IT behind them, and keep both secure, for businesses, schools, hospitals and public institutions. One team for software, IT infrastructure and security: "We build it. We run it. We protect it."
+> Software engineer based in Algeria, focused on backend systems, autonomous AI agents and application security. Founder of NG Development (since 2022) and co-founder and sole engineer of Protectiny. Takes products from idea to production: backend, apps, payments, security testing and deployment.
 
 - Website: https://ngdev.org/ (English) · https://ngdev.org/fr/ (French)
-- Email: business@ngdev.org
-- Phone / WhatsApp (customer service): +213 772 65 34 69
-- Founded: 2022 · 12+ products shipped · 400+ on-site and remote IT interventions
+- Email: nadjem@ngdev.org
+- LinkedIn: https://www.linkedin.com/in/ayoub-n
+- GitHub: https://github.com/ayoubna99
+- 12+ products shipped · led teams of up to 5 engineers · 500+ automated tests written
+- Languages: English (C1), French (fluent), Arabic (native), German (beginner)
+- Certifications: Google Cybersecurity Professional Certificate; NASA Space Apps Challenge 2026
 
-## Services
+## What I do
 
-- Apps & websites: mobile apps for iPhone and Android (Flutter, Kotlin), web apps, SaaS platforms, published on Google Play; checked against the OWASP Top 10 before every release.
-- IT setup and support: servers and virtualization (Hyper-V, VMware, Proxmox), Active Directory, file and DHCP servers, Microsoft 365, Exchange, SharePoint, Intune; level 2/3 support, repairs, equipment renewal and training.
-- Cybersecurity: endpoint protection (Kaspersky, ESET, Sophos, Microsoft Defender), firewalls and web filtering, access control, and website security audits with Recon-AI, our private in-house scanner.
-- Online payments: SATIM card payments, PayPal, Slick Pay, subscriptions and automatic invoices.
-- Backups and data safety: Veeam, NAS storage (Synology, QNAP), scheduled backups and real restore tests.
-- Networks: switching and routing (Cisco, Huawei, Aruba), structured cabling and fiber, server rooms and racks.
-- AI agents and automation: assistants that use tools, process voice, photos and PDFs, and are verified against real results.
-- Backend and APIs: Laravel REST APIs, integrations, hosting and monitoring.
+- Apps & websites: mobile apps for iPhone and Android (Flutter, Kotlin) and web platforms (Laravel), checked against the OWASP Top 10 before every release.
+- Backend & APIs: secure REST APIs, authentication, databases (MySQL, PostgreSQL, Supabase), integrations, signed QR tickets and role systems.
+- AI agents: LLM tool calling, self-learning loops (Thompson sampling, Bayesian inference, off-policy evaluation), voice, photo and PDF understanding.
+- Website security testing: Recon-AI, a private AI-assisted scanner (20+ detection modules), with a prioritized fix list.
+- Online payments: SATIM card payments, PayPal, Slick Pay, subscriptions and invoices.
+- Deployment & DevOps: Linux, Docker, GitHub Actions CI, database migrations, zero-downtime updates.
 
-## Work
+## Projects
 
-- Protectiny (https://protectiny.com): DNS-filtering security SaaS for the Algerian market, live with paying customers; SATIM and PayPal payments.
-- NAQLI (https://ngdev.org/naqli/naqli-landing.html): one app for SEMA metro, SETRAM tram and SNTF train tickets and subscriptions; under study by the Ministry of Transport.
-- Life (https://github.com/ayoubna99/life-agent): autonomous Android agent against doomscrolling; built for the Meta Global AI Hackathon.
-- Recon-AI: AI-assisted website security scanner with 20+ detection modules; private, used only on authorized audits.
-- On-site IT: server rooms, racks, networks and backups for organizations including Grant Thornton Algeria, 2MP Industrie (Blida) and the EPTV data center.
-- SkyShift (https://spherex.ngdev.org): satellite temperatures from NASA SPHEREx data; NASA Space Apps Challenge 2026.
+- Protectiny (https://protectiny.com): DNS-filtering security SaaS for the Algerian market, live with paying customers; co-founder and sole engineer.
+- NAQLI (https://ngdev.org/naqli/naqli-landing.html): one app for SEMA metro, SETRAM tram and SNTF train tickets; led a team of 5; under study by the Ministry of Transport.
+- Life (https://github.com/ayoubna99/life-agent): autonomous Android agent against doomscrolling, built for the Meta Global AI Hackathon; 400+ automated tests.
+- Recon-AI: AI-assisted website security scanner; private, used only on authorized tests.
+- SkyShift (https://spherex.ngdev.org): satellite temperatures from NASA SPHEREx data; led a team of 3 at NASA Space Apps Challenge 2026.
 - Guess My Grade (https://play.google.com/store/apps/details?id=com.guessmygrade.app): grade calculator for students, on Google Play.
-- ngmed: B2B ordering and invoicing platform for medical supplies.
-
-## Co-founders
-
-- Nadjem Ayoub, Co-founder and Head of Engineering (NG Development, Protectiny): https://www.linkedin.com/in/ayoub-n
-- Mekhlef Mohamed Oussama, Co-founder and Head of Business Development (NG Development, Protectiny): https://www.linkedin.com/in/oussama-mekhelef-853731365
+- ngmed: B2B ordering and invoicing platform for medical supplies; led a team of 2.
