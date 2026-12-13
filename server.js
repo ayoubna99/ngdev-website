@@ -9,6 +9,18 @@ const __dirname = path.dirname(__filename);
 
 const app = express();
 
+// One address for Google: https://ngdev.org (no www, no http). Other hosts (e.g. metro.ngdev.org) are left alone.
+const MAIN_HOST = "ngdev.org";
+const hostOf = req => String(req.headers.host || "").toLowerCase().split(":")[0];
+app.use((req, res, next) => {
+  const host = hostOf(req);
+  const insecure = String(req.headers["x-forwarded-proto"] || "").split(",")[0].trim() === "http";
+  if (host === "www." + MAIN_HOST || (host === MAIN_HOST && insecure)) {
+    return res.redirect(301, "https://" + MAIN_HOST + req.originalUrl);
+  }
+  next();
+});
+
 // The app runs straight from the Git folder, so only the website itself is public:
 // no source files, package files, build tools, dependencies or dotfiles.
 const PRIVATE = /^\/(?:server\.js|package(?:-lock)?\.json|tools(?:\/|$)|node_modules(?:\/|$)|\.)/i;
@@ -59,8 +71,17 @@ app.post("/send-email", async (req, res) => {
   }
 });
 
-// Catch-all — serve index.html for any unmatched route
+// The contact form only POSTs here; anyone opening it in a browser goes to the home page.
+app.get("/send-email", (req, res) => res.redirect(301, "/"));
+
+// Unknown pages: on ngdev.org send visitors (and Google) to the real page instead of a copy of it,
+// keeping any query string such as ?utm_source=chatgpt.com. Other hosts keep the old behaviour.
 app.get("/{*path}", (req, res) => {
+  if (hostOf(req) === MAIN_HOST) {
+    const q = req.originalUrl.includes("?") ? req.originalUrl.slice(req.originalUrl.indexOf("?")) : "";
+    const home = /^\/fr(\/|$)/i.test(req.path) ? "/fr/" : "/";
+    return res.redirect(301, home + q);
+  }
   res.sendFile(path.join(__dirname, "index.html"));
 });
 
