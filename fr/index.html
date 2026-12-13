@@ -981,7 +981,7 @@
         <ul class="it-list"><li>Pipelines CI (GitHub Actions)</li><li>Docker &amp; serveurs Linux</li><li>Migrations de bases de données</li><li>Mises à jour sans interruption</li></ul>
       </article>
     </div>
-    <div class="svc-more"><button type="button" class="btn btn-ghost magnetic" data-roll>Voir les 6 services</button></div>
+    <div class="svc-more"><button type="button" class="btn btn-ghost magnetic" data-roll data-less="Voir moins" aria-expanded="false">Voir les 6 services</button></div>
     <div class="cred" data-reveal="up">
       <div>
         <p class="k">certifications/</p>
@@ -1282,7 +1282,7 @@
         </div>
       </article>
     </div>
-    <div class="cases-more"><button type="button" class="btn btn-ghost magnetic" data-roll>Voir 4 autres études de cas</button></div>
+    <div class="cases-more"><button type="button" class="btn btn-ghost magnetic" data-roll data-less="Voir moins" aria-expanded="false">Voir 4 autres études de cas</button></div>
     </div>
   </div>
 </section>
@@ -1831,21 +1831,26 @@ document.addEventListener('DOMContentLoaded', () => {
     const has = (c, f) => f === 'all' || c.dataset.cat.split(' ').includes(f);
     btns.forEach(b => { b.querySelector('.cf-n').textContent = cases.filter(c => has(c, b.dataset.f)).length; });
     const list = document.querySelector('.cases'), moreWrap = document.querySelector('.cases-more');
-    function expand() {
-      if (!list.classList.contains('is-collapsed')) return;
-      list.classList.remove('is-collapsed'); moreWrap.hidden = true;
-      cases.filter(c => c.dataset.more).forEach(c => { c.classList.remove('is-shown'); void c.offsetWidth; c.classList.add('is-shown'); });
+    const label = moreButton(moreWrap.querySelector('button'));
+    function setOpen(open) {
+      const was = !list.classList.contains('is-collapsed');
+      list.classList.toggle('is-collapsed', !open);
+      label(open);
+      if (open && !was) cases.filter(c => c.dataset.more).forEach(c => { c.classList.remove('is-shown'); void c.offsetWidth; c.classList.add('is-shown'); });
     }
     moreWrap.querySelector('button').addEventListener('click', () => {
       if (window.ngStack) window.ngStack.revert();
-      expand();
+      const open = list.classList.contains('is-collapsed');
+      setOpen(open);
       if (window.ngStack) window.ngStack.build();
+      if (!open) scrollToSection('projects');
     });
     btns.forEach(b => b.addEventListener('click', () => {
       const f = b.dataset.f;
       btns.forEach(x => { const on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', on); });
       if (window.ngStack) window.ngStack.revert();
-      expand();
+      setOpen(true);
+      moreWrap.hidden = f !== 'all';
       cases.forEach(c => {
         const show = has(c, f);
         c.classList.toggle('is-hidden', !show);
@@ -1866,15 +1871,34 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', check, { passive: true }); check();
   })();
 
-  /* ── services: show all ── */
+  /* ── "show more / show less" buttons ── */
+  function moreButton(btn) {
+    const first = btn.querySelector('.roll > span');
+    const more = (first ? first.textContent : btn.textContent).trim(), less = btn.dataset.less || 'Show less';
+    return open => {
+      const t = esc(open ? less : more);
+      btn.innerHTML = '<span class="roll"><span>' + t + '</span><span aria-hidden="true">' + t + '</span></span>';
+      btn.setAttribute('aria-expanded', open);
+    };
+  }
+  function scrollToSection(id) {
+    const sec = document.getElementById(id);
+    if (sec && sec.getBoundingClientRect().top < 0) window.scrollTo({ top: window.scrollY + sec.getBoundingClientRect().top - 20, behavior: 'smooth' });
+  }
+  const afterLayoutChange = () => { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); document.dispatchEvent(new Event('slug:done')); };
+
+  /* ── services: show all / show less ── */
   (function () {
     const grid = document.querySelector('.it-grid'), wrap = document.querySelector('.svc-more');
     if (!grid || !wrap) return;
-    wrap.querySelector('button').addEventListener('click', () => {
-      grid.classList.remove('is-collapsed'); wrap.hidden = true;
-      [...grid.children].slice(3).forEach(c => { c.classList.add('is-shown'); });
-      if (window.ScrollTrigger) window.ScrollTrigger.refresh();
-      document.dispatchEvent(new Event('slug:done'));
+    const btn = wrap.querySelector('button'), label = moreButton(btn);
+    btn.addEventListener('click', () => {
+      const open = grid.classList.contains('is-collapsed');
+      grid.classList.toggle('is-collapsed', !open);
+      label(open);
+      if (open) [...grid.children].slice(3).forEach(c => { c.classList.remove('is-shown'); void c.offsetWidth; c.classList.add('is-shown'); });
+      else scrollToSection('services');
+      afterLayoutChange();
     });
   })();
 

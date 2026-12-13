@@ -723,3 +723,4 @@ JS.extend([
     ("'Network error. Please try again or email nadjem@ngdev.org directly.'", "'Erreur réseau. Réessayez ou écrivez directement à nadjem@ngdev.org.'"),
 ])
 JS.append(("['v', 'algeria']", "['v', 'algérie']"))
+JS.append(('data-less="Show less"', 'data-less="Voir moins"'))
