@@ -6,6 +6,9 @@
 <title>NG Development — Software &amp; IT Services for Modern Businesses</title>
 <meta name="description" content="NG Development builds web, mobile and backend software, and installs, secures and supports the infrastructure it runs on: servers, backups, cybersecurity and IT support.">
 <meta name="theme-color" content="#f6f8f3">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/ng-logo-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/logo/ng-logo-192.png">
+<link rel="apple-touch-icon" href="/assets/logo/ng-logo-180.png">
 <link rel="canonical" href="https://ngdev.org/">
 <script type="application/ld+json">
 {
@@ -14,7 +17,7 @@
  "@id": "https://ngdev.org/#org",
  "name": "NG Development",
  "url": "https://ngdev.org/",
- "logo": "https://ngdev.org/assets/ngdev_logo.png",
+ "logo": "https://ngdev.org/assets/logo/ng-logo-512.png",
  "description": "Software and IT company in Algeria: apps and websites, IT setup and support, cybersecurity, online payments, backups, networks and AI agents. We build it, we run it, we protect it.",
  "slogan": "We build it. We run it. We protect it.",
  "foundingDate": "2022",
@@ -226,9 +229,9 @@
   .nav.is-scrolled { background: rgba(255,255,255,0.9); border-color: var(--line-2); box-shadow: 0 14px 40px -24px rgba(12,15,13,0.35); }
 
   .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; font-stretch: 110%; }
-  .logo-mark { width: 30px; height: 30px; border-radius: 8px; background: var(--lime); display: grid; place-items: center; flex-shrink: 0; transition: transform .6s var(--ease); }
-  .logo:hover .logo-mark { transform: rotate(-90deg); }
-  .logo-mark svg { width: 16px; height: 16px; }
+  .logo-mark { width: 32px; height: 32px; flex-shrink: 0; display: block; transition: transform .6s var(--ease); }
+  .logo-mark img { display: block; width: 100%; height: 100%; }
+  .logo:hover .logo-mark { transform: rotate(-8deg) scale(1.08); }
 
   .nav-links { display: flex; gap: 2px; list-style: none; }
   .nav-links a {
@@ -878,12 +881,7 @@
 <!-- NAV -->
 <nav class="nav" id="nav" aria-label="Main" data-hero>
   <a href="#" class="logo" aria-label="NG Development, back to top">
-    <span class="logo-mark">
-      <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M2 3h5l4 5H6L2 3z" fill="#0c0f0d"/>
-        <path d="M7 8l2 5h5L9 3" fill="#0c0f0d" opacity="0.5"/>
-      </svg>
-    </span>
+    <span class="logo-mark"><img src="/assets/logo/ng-logo-64.png" alt="" width="32" height="32"></span>
     NG Development
   </a>
   <ul class="nav-links">
@@ -1585,12 +1583,7 @@
     <div class="footer-top">
       <div>
         <a href="#" class="logo">
-          <span class="logo-mark" style="width:26px;height:26px;">
-            <svg viewBox="0 0 16 16" fill="none" width="14" height="14">
-              <path d="M2 3h5l4 5H6L2 3z" fill="#0c0f0d"/>
-              <path d="M7 8l2 5h5L9 3" fill="#0c0f0d" opacity="0.5"/>
-            </svg>
-          </span>
+          <span class="logo-mark" style="width:28px;height:28px;"><img src="/assets/logo/ng-logo-64.png" alt="" width="28" height="28"></span>
           NG Development
         </a>
         <p class="footer-note">Software, IT &amp; security, under one roof.</p>
